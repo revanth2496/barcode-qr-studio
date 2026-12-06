@@ -2,7 +2,7 @@ import os
 import re
 import sys
 import subprocess
-import tkinter as tk
+import streamlit as st
 from tkinter import ttk, filedialog, messagebox
 from pathlib import Path
 
